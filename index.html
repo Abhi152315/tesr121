@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>URBAN Orthopedic Car Neck Rest Pillow - FOMO Deal</title>
+  <style>
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #121212;
+      color: #f5f5f5;
+      padding: 20px;
+      line-height: 1.5;
+      user-select: none;
+    }
+    a {
+      color: #00d0ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #1e1e1e;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 0 15px #00d0ff99;
+      position: relative;
+    }
+
+    /* Logo */
+    .logo {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .logo img {
+      height: 60px;
+      user-select: none;
+    }
+
+    /* Product Header */
+    .product-header {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+    .product-images {
+      flex: 1 1 300px;
+      max-width: 350px;
+    }
+    .product-images img.main-image {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #00d0ffcc;
+      user-select: none;
+    }
+    .product-thumbnails {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .product-thumbnails img {
+      cursor: pointer;
+      width: 60px;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      transition: border-color 0.3s ease;
+      user-select: none;
+    }
+    .product-thumbnails img.selected {
+      border-color: #00d0ff;
+    }
+
+    /* Product details */
+    .product-details {
+      flex: 1 1 300px;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .product-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #00d0ff;
+      margin-bottom: 10px;
+      user-select: text;
+    }
+
+    .brand {
+      font-size: 14px;
+      font-weight: 600;
+      color: #49eaff;
+      margin-bottom: 10px;
+      user-select: text;
+    }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      user-select: none;
+    }
+    .stars {
+      color: #ffc107;
+      font-size: 18px;
+    }
+    .rating-count {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #00ff90;
+    }
+    .price .mrp {
+      text-decoration: line-through;
+      color: #888;
+      font-size: 16px;
+      margin-left: 10px;
+      font-weight: 500;
+    }
+
+    /* Countdown */
+    .countdown-container {
+      background: #007fa8;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      text-align: center;
+      color: white;
+      user-select: none;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px #00c1ffcc;
+    }
+
+    /* Quantity selector */
+    .quantity-box {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .quantity-box label {
+      font-weight: 600;
+      font-size: 16px;
+      user-select: none;
+    }
+    .quantity-box input[type=number] {
+      width: 60px;
+      font-size: 16px;
+      padding: 6px;
+      border: none;
+      border-radius: 6px;
+      text-align: center;
+      outline: none;
+      user-select: text;
+    }
+    .quantity-box input[type=number]::-webkit-inner-spin-button,
+    .quantity-box input[type=number]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    /* Buy Now button */
+    .buy-now-btn {
+      margin-top: 20px;
+      background: linear-gradient(270deg, #00ff90, #00aaff, #0066ff);
+      background-size: 600% 600%;
+      border: none;
+      color: #111;
+      font-weight: 700;
+      font-size: 18px;
+      padding: 14px 30px;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 15px #00ff90aa;
+      transition: box-shadow 0.3s ease;
+      user-select: none;
+      animation: glowing 4s linear infinite;
+    }
+    .buy-now-btn:hover {
+      box-shadow: 0 0 30px #00ffaacc, 0 0 60px #00ff90cc;
+    }
+    @keyframes glowing {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    /* Payment method highlight */
+    .payment-method {
+      margin-top: 15px;
+      font-weight: 700;
+      font-size: 18px;
+      color: #00ff90;
+      background: #004422;
+      padding: 12px 20px;
+      border-radius: 30px;
+      user-select: none;
+      width: fit-content;
+      box-shadow: 0 0 20px #00ff90aa;
+    }
+
+    /* Trust badges */
+    .trust-badges {
+      margin-top: 25px;
+      display: flex;
+      gap: 18px;
+      user-select: none;
+      flex-wrap: wrap;
+    }
+    .badge {
+      background: #003344;
+      border-radius: 12px;
+      padding: 10px 16px;
+      color: #9fffcf;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 0 12px #00ff90aa;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge svg {
+      fill: #00ff90;
+      width: 20px;
+      height: 20px;
+    }
+
+    /* WhatsApp live chat button */
+    .whatsapp-chat {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25d366;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px #19b05faa;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      z-index: 1001;
+      user-select: none;
+    }
+    .whatsapp-chat:hover {
+      background: #1ebe57;
+    }
+    .whatsapp-chat svg {
+      width: 32px;
+      height: 32px;
+      fill: white;
+    }
+
+    /* Reviews */
+    .reviews {
+      margin-top: 25px;
+      font-weight: 600;
+      user-select: none;
+    }
+    .reviews span {
+      color: #00ff90;
+    }
+
+    /* Live orders popup container */
+    .live-orders-popup {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      background: #001f2fdd;
+      border-radius: 12px;
+      max-width: 300px;
+      padding: 12px 18px;
+      color: #9fffcf;
+      font-size: 14px;
+      box-shadow: 0 0 15px #00ff90cc;
+      z-index: 1000;
+      user-select: none;
+      font-weight: 600;
+    }
+
+    /* Order count ticker */
+    .order-count-ticker {
+      background: #003844aa;
+      color: #00ff90;
+      padding: 10px 20px;
+      font-size: 20px;
+      font-weight: 700;
+      border-radius: 30px;
+      text-align: center;
+      box-shadow: 0 0 25px #00ff90bb;
+      margin: 25px 0 10px 0;
+      user-select: none;
+    }
+
+    /* Order form overlay */
+    .order-form-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: #000d1aee;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 2000;
+      user-select: none;
+      padding: 15px;
+    }
+    .order-form-wrapper {
+      background: #1e1e1e;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 480px;
+      padding: 25px;
+      box-shadow: 0 0 20px #00ff90aa;
+      color: #baffc9;
+      user-select: text;
+    }
+    .order-form-wrapper h2 {
+      color: #00d0ff;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .order-form-wrapper label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .order-form-wrapper input, .order-form-wrapper select, .order-form-wrapper textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      background: #002b42;
+      color: #c0ffc0;
+      resize: vertical;
+      user-select: text;
+    }
+    .order-form-wrapper textarea {
+      min-height: 60px;
+    }
+    .order-form-wrapper button.confirm-btn {
+      margin-top: 25px;
+      padding: 12px 0;
+      width: 100%;
+      background: linear-gradient(270deg, #00ff90, #00aaff, #0066ff);
+      background-size: 600% 600%;
+      font-weight: 700;
+      font-size: 20px;
+      border-radius: 30px;
+      border: none;
+      color: #111;
+      cursor: pointer;
+      animation: glowing 4s linear infinite;
+      box-shadow: 0 0 20px #00ffaacc;
+    }
+    .order-form-wrapper button.confirm-btn:hover {
+      box-shadow: 0 0 40px #00ff90dd, 0 0 80px #00ffaaee;
+    }
+    .close-form-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 24px;
+      font-weight: 700;
+      color: #00ff90cc;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Order success */
+    .order-success {
+      text-align: center;
+      padding: 25px;
+    }
+    .order-success h3 {
+      color: #00ff90;
+      margin-bottom: 18px;
+    }
+    .order-success p {
+      margin: 8px 0;
+    }
+    .order-success .whatsapp-support {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #00d0ff;
+      user-select: text;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      .product-header {
+        flex-direction: column;
+        align-items: center;
+      }
+      .product-details, .product-images {
+        max-width: 100%;
+      }
+      .trust-badges {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="https://i.ibb.co/XxZqVwkY/Screenshot-1-removebg-preview.png" alt="URBAN Logo" draggable="false" />
+    </div>
+
+    <!-- Product Header -->
+    <div class="product-header">
+
+      <!-- Images -->
+      <div class="product-images" role="region" aria-label="Product images">
+        <img src="https://i.ibb.co/PswVBWkD/3.png" alt="URBAN Orthopedic Car Neck Rest Pillow main image" class="main-image" id="mainImage" draggable="false" />
+        <div class="product-thumbnails" role="list" aria-label="Product image thumbnails">
+          <img src="https://i.ibb.co/PswVBWkD/3.png" alt="Image 1" data-full="https://i.ibb.co/PswVBWkD/3.png" class="selected" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/2YNBq9V5/2.png" alt="Image 2" data-full="https://i.ibb.co/2YNBq9V5/2.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/JW5SXpZ3/3.png" alt="Image 3" data-full="https://i.ibb.co/JW5SXpZ3/3.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/xqnYxxCv/4.png" alt="Image 4" data-full="https://i.ibb.co/xqnYxxCv/4.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/1f5LZyMy/5.png" alt="Image 5" data-full="https://i.ibb.co/1f5LZyMy/5.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/d0LY7SXP/6.png" alt="Image 6" data-full="https://i.ibb.co/d0LY7SXP/6.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/wFs9wLp9/7.png" alt="Image 7" data-full="https://i.ibb.co/wFs9wLp9/7.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/5X7wdTcL/8.png" alt="Image 8" data-full="https://i.ibb.co/5X7wdTcL/8.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/1Jn0vtTF/9.png" alt="Image 9" data-full="https://i.ibb.co/1Jn0vtTF/9.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/gZp3QQt8/10.png" alt="Image 10" data-full="https://i.ibb.co/gZp3QQt8/10.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/5PxVyLL/11.png" alt="Image 11" data-full="https://i.ibb.co/5PxVyLL/11.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/MydMpXYv/12.png" alt="Image 12" data-full="https://i.ibb.co/MydMpXYv/12.png" role="listitem" draggable="false" />
+          <img src="https://i.ibb.co/8nDQpMHG/13.png" alt="Image 13" data-full="https://i.ibb.co/8nDQpMHG/13.png" role="listitem" draggable="false" />
+        </div>
+      </div>
+
+      <!-- Details -->
+      <div class="product-details" role="main" aria-label="Product details">
+        <div class="product-title" tabindex="0" aria-label="Product title">
+          URBAN Orthopedic Car Neck Rest Pillow<br/>
+          <span style="font-weight:400;font-size:14px;">Superior Neck Support Cushion - Car Neck Pillow for Neck Pain Relief</span>
+        </div>
+        <div class="brand" tabindex="0" aria-label="Brand">
+          Brand: URBAN
+        </div>
+
+        <div class="rating" aria-label="Rating 4.8 out of 5 stars with 2784 reviews">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="rating-count"><span id="reviewsCount">2784</span> reviews</div>
+        </div>
+
+        <div class="price" aria-label="Deal price 999 rupees, original price 2499 rupees">
+          ₹999 <span class="mrp">₹2499 MRP</span>
+        </div>
+
+        <div class="countdown-container" aria-live="polite" aria-atomic="true" aria-label="Deal countdown timer">
+          Hurry! Deal ends in <span id="countdownTimer">05:00</span>
+        </div>
+
+        <div class="quantity-box" aria-label="Select quantity to order">
+          <label for="quantityInput">Quantity:</label>
+          <input type="number" id="quantityInput" min="1" step="1" value="1" aria-describedby="quantityHelp" />
+        </div>
+
+        <button class="buy-now-btn" id="buyNowBtn" aria-label="Buy now button, press to order">BUY NOW</button>
+
+        <div class="payment-method" aria-label="Cash on delivery payment method">
+          CASH on DELIVERY
+        </div>
+
+        <div class="trust-badges" aria-label="Trust badges and guarantees">
+          <div class="badge" title="100% Delivery">
+            <svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5 1.5-1.5L9 13.2l7-7 1.5 1.5z"/></svg>
+            100% Delivery
+          </div>
+          <div class="badge" title="5 to 7 Days Guaranteed Delivery">
+            <svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5 1.5-1.5L9 13.2l7-7 1.5 1.5z"/></svg>
+            5 to 7 Days Delivery
+          </div>
+          <div class="badge" title="Cash on Delivery Available">
+            <svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5 1.5-1.5L9 13.2l7-7 1.5 1.5z"/></svg>
+            CASH on Delivery
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="order-count-ticker" aria-live="polite" aria-atomic="true" aria-label="Live total orders count">
+      Orders placed: <span id="liveOrderCount">102547+</span>
+    </div>
+
+  </div>
+
+  <!-- Live orders popup -->
+  <div class="live-orders-popup" aria-live="assertive" id="liveOrdersPopup" aria-label="Live recent orders popup">
+    <span id="liveOrderMessage">Anish ordered from Karnataka</span>
+  </div>
+
+  <!-- WhatsApp chat button -->
+  <a href="https://wa.me/message/EZG4ZBTGIN66F1" target="_blank" rel="noopener" class="whatsapp-chat" aria-label="Chat on WhatsApp with support">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.359 11.359 0 0012 0C5.373 0 0 5.37 0 12a11.93 11.93 0 001.54 6.09L0 24l5.97-1.54A11.962 11.962 0 0012 24c6.627 0 12-5.373 12-12 0-3.19-1.315-6.185-3.48-8.52zm-8.906 17.508a9.144 9.144 0 01-4.706-1.495l-.34-.201-3.538.913.95-3.451-.22-.35a9.09 9.09 0 01-1.42-5.024 9.158 9.158 0 0117.802-3.573 8.9 8.9 0 01-2.619 7.301 8.993 8.993 0 01-4.63 2.379h-.004zm2.992-6.246l-.004-.36c-.004-.293-.217-.676-.696-1.052-.17-.144-.34-.179-.495-.177-.261.005-1.22.483-1.494.548-.277.065-.457.096-.656-.098-.197-.195-.71-.721-1.097-.881-.38-.16-.63-.07-.892-.064-.26.005-.56.073-.855.35-.295.276-1.126 1.102-1.126 2.69s1.154 3.115 1.316 3.336c.16.22 2.268 3.63 5.45 4.904.763.329 1.357.524 1.822.67.766.23 1.463.198 2.013.121.615-.088 1.88-.766 2.145-1.51.264-.743.264-1.382.185-1.512-.073-.13-.27-.22-.563-.38z"/>
+    </svg>
+  </a>
+
+  <!-- Order form modal -->
+  <div class="order-form-overlay" id="orderFormOverlay" role="dialog" aria-modal="true" aria-labelledby="orderFormTitle">
+    <div class="order-form-wrapper">
+      <div class="close-form-btn" id="closeFormBtn" tabindex="0" role="button" aria-label="Close order form">&times;</div>
+      <h2 id="orderFormTitle">Place Your Order</h2>
+      <form id="orderForm" autocomplete="off">
+        <label for="nameInput">Name</label>
+        <input type="text" id="nameInput" name="name" required placeholder="Full name" aria-required="true" />
+
+        <label for="addressInput">Address</label>
+        <textarea id="addressInput" name="address" required placeholder="Full address" aria-required="true"></textarea>
+
+        <label for="landmarkInput">Landmark</label>
+        <input type="text" id="landmarkInput" name="landmark" placeholder="Nearby landmark" />
+
+        <label for="mobileInput">Mobile Number</label>
+        <input type="tel" id="mobileInput" name="mobileNumber" pattern="[0-9]{10}" required placeholder="10-digit mobile number" aria-required="true" />
+
+        <label for="quantityFormInput">Quantity</label>
+        <input type="number" id="quantityFormInput" name="quantity" min="1" step="1" value="1" required aria-required="true" />
+
+        <label for="paymentMethod">Payment Method</label>
+        <select id="paymentMethod" name="paymentMethod" required aria-required="true" aria-label="Payment method selection">
+          <option value="Cash on Delivery" selected>CASH on DELIVERY</option>
+        </select>
+
+        <button type="submit" class="confirm-btn" aria-live="polite">Confirm Order</button>
+      </form>
+      <div class="order-success" id="orderSuccess" style="display:none;">
+        <h3>Order Successful!</h3>
+        <p>Your order ID is: <span id="displayOrderId"></span></p>
+        <p class="whatsapp-support">For support, WhatsApp us at <a href="tel:8088659806">8088659806</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Product images swap
+    const mainImage = document.getElementById('mainImage');
+    const thumbnails = document.querySelectorAll('.product-thumbnails img');
+    thumbnails.forEach(img => {
+      img.addEventListener('click', () => {
+        thumbnails.forEach(i => i.classList.remove('selected'));
+        img.classList.add('selected');
+        mainImage.src = img.dataset.full;
+        mainImage.alt = img.alt;
+      });
+    });
+
+    // Countdown timer with cycles: 5 min, then 2 min, then multiple 1 min loops
+    const countdownElem = document.getElementById('countdownTimer');
+    let stages = [300, 120, 60, 60, 60, 60, 60]; // seconds: 5 min, 2 min, followed by five 1-min stages
+    let stageIndex = 0;
+    let timeLeft = stages[stageIndex];
+
+    function updateCountdown() {
+      let mins = Math.floor(timeLeft / 60);
+      let secs = timeLeft % 60;
+      countdownElem.textContent = `${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}`;
+      if (timeLeft <= 0) {
+        stageIndex++;
+        if (stageIndex >= stages.length) stageIndex = 2;  // recycle last stages indefinitely
+        timeLeft = stages[stageIndex];
+      } else {
+        timeLeft--;
+      }
+    }
+    setInterval(updateCountdown, 1000);
+
+    // Live order count ticker with increments cycling
+    const liveOrderCountElem = document.getElementById('liveOrderCount');
+    let liveOrderCount = 102547;
+    let increments = [14, 89, 24, 1, 5, 14, 84, 12, 58, 24, 14, 26, 41, 35, 61];
+    let incIndex = 0;
+    setInterval(() => {
+      liveOrderCount += increments[incIndex];
+      incIndex = (incIndex + 1) % increments.length;
+      liveOrderCountElem.textContent = liveOrderCount.toLocaleString() + "+";
+    }, 1000);
+
+    // Reviews count increment simulation
+    const reviewsCountElem = document.getElementById('reviewsCount');
+    let reviewsCount = 2784;
+    let reviewsIncr = [2,5,6,4,1,3,1,8,9,4,1,3];
+    let revIndex = 0;
+    setInterval(() => {
+      reviewsCount += reviewsIncr[revIndex];
+      revIndex = (revIndex + 1) % reviewsIncr.length;
+      reviewsCountElem.textContent = reviewsCount;
+    }, 2000);
+
+    // Live orders popup messages from Indian names and states
+    const liveOrdersPopup = document.getElementById('liveOrdersPopup');
+    const liveOrderMessage = document.getElementById('liveOrderMessage');
+
+    const indianNamesStates = [
+      "Anish ordered from Karnataka", "Manish ordered from Bihar", "Aditi ordered from Maharashtra", "Rohit ordered from Tamil Nadu",
+      "Pooja ordered from Delhi", "Saurabh ordered from Gujarat", "Neha ordered from Punjab", "Rahul ordered from Rajasthan",
+      "Sunita ordered from Odisha", "Kiran ordered from Kerala", "Vikram ordered from Telangana", "Simran ordered from West Bengal",
+      "Ajay ordered from Haryana", "Deepa ordered from Assam", "Sandeep ordered from Uttar Pradesh", "Priya ordered from Madhya Pradesh",
+      "Rakesh ordered from Chhattisgarh", "Nisha ordered from Jharkhand", "Vivek ordered from Goa", "Sneha ordered from Arunachal Pradesh",
+      "Aman ordered from Himachal Pradesh", "Meena ordered from Tripura", "Sanjay ordered from Uttarakhand", "Lata ordered from Manipur",
+      "Kamal ordered from Meghalaya", "Rita ordered from Nagaland", "Iqbal ordered from Jammu and Kashmir", "Farah ordered from Ladakh",
+      "Gaurav ordered from Puducherry", "Mira ordered from Andaman and Nicobar", "Adil ordered from Dadra and Nagar Haveli", "Neelam ordered from Daman and Diu",
+      "Tarun ordered from Sikkim", "Rina ordered from Mizoram", "Harish ordered from Punjab", "Rekha ordered from West Bengal",
+      "Vijay ordered from Maharashtra", "Sunil ordered from Karnataka", "Bhavna ordered from Gujarat", "Amit ordered from Rajasthan",
+      "Kavita ordered from Delhi", "Rohan ordered from Tamil Nadu", "Sonia ordered from Kerala", "Nitin ordered from Telangana",
+      "Seema ordered from Uttar Pradesh", "Anita ordered from Haryana", "Deepak ordered from Assam", "Anju ordered from Odisha",
+      "Mahesh ordered from Madhya Pradesh", "Geeta ordered from Chhattisgarh", "Ajit ordered from Jharkhand", "Divya ordered from Goa"
+    ];
+
+    let liveOrderIndex = 0;
+
+    // Cycle live order messages every 4 sec with fade in/out
+    function cycleLiveOrderMessage() {
+      liveOrdersPopup.style.opacity = 0;
+      setTimeout(() => {
+        liveOrderMessage.textContent = indianNamesStates[liveOrderIndex];
+        liveOrdersPopup.style.opacity = 1;
+        liveOrderIndex = (liveOrderIndex + 1) % indianNamesStates.length;
+      }, 500);
+    }
+    setInterval(cycleLiveOrderMessage, 4000);
+    cycleLiveOrderMessage();
+
+    // Order form handling
+    const buyNowBtn = document.getElementById('buyNowBtn');
+    const orderFormOverlay = document.getElementById('orderFormOverlay');
+    const closeFormBtn = document.getElementById('closeFormBtn');
+    const orderForm = document.getElementById('orderForm');
+    const quantityInput = document.getElementById('quantityInput');
+    const quantityFormInput = document.getElementById('quantityFormInput');
+    const orderSuccess = document.getElementById('orderSuccess');
+    const displayOrderId = document.getElementById('displayOrderId');
+
+    // Open order form overlay when buy now clicked
+    buyNowBtn.addEventListener('click', () => {
+      quantityFormInput.value = quantityInput.value;
+      orderSuccess.style.display = 'none';
+      orderForm.style.display = 'block';
+      orderFormOverlay.style.display = 'flex';
+    });
+
+    closeFormBtn.addEventListener('click', () => {
+      orderFormOverlay.style.display = 'none';
+      orderForm.reset();
+    });
+
+    // Sync quantity inputs between main page and form
+    quantityInput.addEventListener('change', () => {
+      if (quantityInput.value < 1) quantityInput.value = 1;
+    });
+    quantityFormInput.addEventListener('change', () => {
+      if (quantityFormInput.value < 1) quantityFormInput.value = 1;
+    });
+
+    // On form submit
+    orderForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Validate mobile number length (10 digits)
+      let mob = orderForm.mobileNumber.value.trim();
+      if (!/^[0-9]{10}$/.test(mob)) {
+        alert("Please enter a valid 10-digit mobile number.");
+        orderForm.mobileNumber.focus();
+        return;
+      }
+
+      // Prepare order data
+      const orderData = {
+        name: orderForm.name.value.trim(),
+        address: orderForm.address.value.trim(),
+        landmark: orderForm.landmark.value.trim(),
+        mobileNumber: mob,
+        quantity: parseInt(orderForm.quantity.value) || 1,
+        paymentMethod: orderForm.paymentMethod.value
+      };
+
+      // Disable form during submission
+      orderForm.querySelector('button[type="submit"]').disabled = true;
+      orderForm.querySelector('button[type="submit"]').textContent = "Placing order...";
+
+      // POST order to your Google Apps Script URL
+      fetch('https://script.google.com/macros/s/AKfycbwGoaLqQpOB6pZuYO6UQeEVNgRN7hbj3p3wXHUhfkgT4w42aA3fCZVmv26LFW6RfQpsrA/exec', {
+        method: 'POST',
+        body: JSON.stringify(orderData),
+        headers: {
+          'Content-Type': 'application/json'
+        }
+      }).then(response => response.json())
+        .then(data => {
+          if(data.status === 'success'){
+            displayOrderId.textContent = data.orderId || 'URBXXXXXXX';
+            orderForm.style.display = 'none';
+            orderSuccess.style.display = 'block';
+          } else {
+            alert('Order failed: ' + data.message);
+          }
+        }).catch(err => {
+          alert('Error placing order. Please try again.');
+        }).finally(() => {
+          orderForm.querySelector('button[type="submit"]').disabled = false;
+          orderForm.querySelector('button[type="submit"]').textContent = "Confirm Order";
+        });
+    });
+
+  </script>
+
+</body>
+</html>
